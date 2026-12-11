@@ -1,0 +1,11 @@
+[package]
+name = "zephyr-ext"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+wasmi = "2.0.5"
+
+[dev-dependencies]
+wat = "1.264.0"

@@ -1,0 +1,16 @@
+[package]
+name = "zephyr-cdpprobe"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+serde_json = "1.0.154"
+tungstenite = "0.30.0"
+
+[dependencies.zephyr-adblock]
+path = "../adblock"
+
+[target.'cfg(windows)'.dependencies]
+zephyr-platform = { path = "../platform" }
+zephyr-ramprobe = { path = "../ramprobe" }
